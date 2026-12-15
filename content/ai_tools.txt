@@ -1,0 +1,52 @@
+Isang prompt para sa client email na pro || Ilagay ang context ng email || Sabihin ang tono: friendly pero formal || Basahin at ayusin bago i-send
+Gamitin ang AI para mag-summarize ng mahabang email || I-paste ang email || Hingin ang 3 bullet points || I-check kung tama ang detalye
+AI para sa meeting notes || I-record (kung pinayagan) o isulat || Ipa-ayos sa AI || Idagdag ang action items
+Paano gumawa ng SOP gamit ang AI || Ilista ang mga hakbang mo || Ipa-format sa AI || Ikaw pa rin ang mag-check
+Google Sheets formula na hindi mo alam? Itanong sa AI || Sabihin kung ano ang gusto mong mangyari || Ibigay ang column names || I-test sa maliit na data
+AI para sa customer reply || Ibigay ang tanong ng customer || Ibigay ang policy ng company || I-personalize ang sagot
+Paano mag-practice ng interview gamit ang AI || Hilingin na maging interviewer siya || Sagutin nang totoo || Hingin ang feedback
+AI para ayusin ang resume mo || I-paste ang resume at job post || Itanong kung ano ang kulang || Wag hayaang mag-imbento ng experience
+3 bagay na hindi dapat i-paste sa AI || Passwords || Personal na data ng customer || Confidential na files ng client
+Paano gumawa ng content calendar gamit ang AI || Sabihin ang negosyo at audience || Hingin ang 30 araw na ideas || Piliin at ayusin ang pinakamaganda
+AI para mag-translate nang tama || Sabihin kung para kanino || I-check ang tono || Ipabasa sa native speaker kung mahalaga
+Gamitin ang AI para mag-brainstorm || Magtanong ng 10 ideas || Pumili ng 2 || Ikaw ang magpapaganda
+Paano sumulat ng magandang prompt || Sino ka at ano ang task || Ano ang format ng sagot || Magbigay ng halimbawa
+Canva para sa VA: 3 basics || Gumamit ng templates || Brand colors ng client || I-download sa tamang size
+AI para mag-proofread || I-paste ang text || Hilingin na i-highlight ang mali || Ikaw ang magdedesisyon sa pagbabago
+Zapier o Make: ano 'yan? || Nagkokonekta ng apps || Awtomatikong gumagawa ng task || Nakakatipid ng oras
+Gamitin ang AI para sa research || Itanong ang overview || Hingin ang sources || I-verify ang mga fact
+Slack tips para sa VA || Gumamit ng threads || I-set ang status mo || I-mute ang hindi kailangan
+Gumawa ng FAQ para sa client gamit ang AI || Ilista ang madalas na tanong || Ipa-draft ang sagot || I-review kasama ang client
+AI para sa social media captions || Ibigay ang produkto at audience || Hingin ang 5 options || I-edit sa boses ng brand
+Google Calendar tricks || Kulay bawat uri ng meeting || Default na reminder || Gumamit ng appointment slots
+Paano gamitin ang AI nang hindi nagiging tamad || Ikaw pa rin ang nag-iisip || AI ay katulong, hindi kapalit || Laging i-check ang output
+AI para gumawa ng training checklist || Ilarawan ang role || Hingin ang checklist kada linggo || Iakma sa totoong trabaho
+Chrome extensions na nakakatulong sa VA || Password manager || Grammar checker || Screenshot tool
+AI para sa data cleanup || Ipaliwanag ang gulo sa data || Hingin ang formula o hakbang || I-backup muna ang data
+Paano gumawa ng email templates gamit ang AI || Ilista ang mga uri ng email || Ipa-draft ang bawat isa || I-save sa drafts o tool
+Loom o screen recording: bakit gamitin || Mas mabilis kaysa mahabang email || Kita ang proseso || Pwedeng balikan
+AI para sa job applications || Ipa-customize ang cover letter || Sabihin ang job post || Ikaw ang mag-check ng totoo
+Notion o Google Docs para sa notes || Isang lugar para sa lahat || Gumamit ng headings || I-share sa team kung kailangan
+AI para mag-plano ng araw mo || Ilista ang tasks || Hingin ang schedule || Ayusin ayon sa enerhiya mo
+3 libreng tools na dapat alam ng VA || Google Workspace || Canva free || Trello o katulad
+AI para sa customer feedback analysis || I-paste ang mga review || Hingin ang top 3 na reklamo || Gumawa ng aksyon
+Paano mag-automate ng paulit-ulit na email || Gumamit ng templates || Mag-set ng filters || Gumamit ng scheduled send
+AI para gumawa ng quiz o training material || Ibigay ang topic || Hingin ang 5 tanong || I-check ang mga sagot
+Paano gamitin ang AI sa scheduling || Ilagay ang availability || Hilingin ang best na schedule || I-confirm sa mga tao
+Mga senyales na mali ang sagot ng AI || Sobrang sigurado pero walang source || Hindi tugma sa alam mo || Iba-iba sa bawat tanong
+AI para sa product descriptions || Ilista ang features || Sabihin ang audience || Gawing maikli at malinaw
+Trello basics para sa VA || Board bawat project || Cards para sa tasks || Ilipat pag tapos na
+AI para ayusin ang tono ng message mo || I-paste ang draft || Sabihin kung anong tono ang gusto || Piliin ang natural sa'yo
+Paano mag-transcribe nang mas mabilis || Gumamit ng auto-transcribe || I-correct ang mga mali || Lagyan ng timestamps
+AI para sa spreadsheet reports || Ilarawan ang report na gusto mo || Hingin ang formulas || Gumawa ng simpleng chart
+Paano mag-ingat sa AI-generated na content || Wag kopyahin nang buo || Lagyan ng sariling boses || Sundin ang patakaran ng client
+AI para gumawa ng follow-up sequence || Ilarawan ang sitwasyon || Hingin ang 3 follow-ups || Lagyan ng tamang pagitan
+Gmail shortcuts na nakakatipid ng oras || E para archive || R para reply || C para compose
+AI para mag-prepare sa mahirap na usapan || Ilarawan ang sitwasyon || Mag-practice ng sagot || Hingin ang feedback sa tono
+Paano gamitin ang AI sa pag-aaral ng bagong skill || Hingin ang study plan || Magtanong araw-araw || Gumawa ng maliit na project
+AI para gumawa ng job description || Ilista ang tasks || Ilagay ang skills na kailangan || Gawing malinaw at patas
+Paano gamitin ang Google Forms sa trabaho || Para sa feedback || Para sa sign-ups || Konektado sa Sheets
+AI para i-summarize ang mahabang dokumento || I-paste ang bahagi || Hingin ang buod || Basahin pa rin ang mahalagang bahagi
+3 paraan para hindi ka mapalitan ng AI || Maging magaling sa tao || Matutong gumamit ng AI || Mag-isip nang kritikal
+AI para gumawa ng presentation outline || Ibigay ang topic at audience || Hingin ang outline || Ikaw ang gagawa ng slides
+Paano mag-organize ng passwords nang ligtas || Gumamit ng password manager || Iba-iba ang password || I-on ang 2-factor authentication
