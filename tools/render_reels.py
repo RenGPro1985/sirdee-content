@@ -89,7 +89,12 @@ def render(r):
     cmd = ["ffmpeg", "-y", "-loglevel", "error"]
     for p, dur in zip(paths, durs):
         cmd += ["-loop", "1", "-framerate", "30", "-t", str(dur), "-i", p]
-    cmd += ["-f", "lavfi", "-t", str(sum(durs) - fade * 4), "-i", "anullsrc=r=44100:cl=stereo"]
+    # original lo-fi music bed (make_music.py), seeded by file name so each reel differs
+    import zlib
+    wav = os.path.join(tmp, "music.wav")
+    subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "make_music.py"),
+                    wav, str(zlib.crc32(os.path.basename(out).encode()) % 1000), str(sum(durs) - fade * 4)], check=True)
+    cmd += ["-i", wav]
     chain, prev, off = [], "[0:v]", 0.0
     for i in range(1, 5):
         off += durs[i - 1] - fade
@@ -99,7 +104,7 @@ def render(r):
     chain.append(f"{prev}format=yuv420p[vout]")
     cmd += ["-filter_complex", ";".join(chain), "-map", "[vout]", "-map", "5:a",
             "-c:v", "libx264", "-preset", "veryfast", "-crf", "28", "-r", "30",
-            "-c:a", "aac", "-b:a", "64k", "-shortest", "-movflags", "+faststart", out]
+            "-c:a", "aac", "-b:a", "128k", "-af", "loudnorm=I=-16:TP=-1.5", "-shortest", "-movflags", "+faststart", out]
     subprocess.run(cmd, check=True)
     for p in paths[:4]: os.remove(p)
 
