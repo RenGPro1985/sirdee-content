@@ -6,6 +6,11 @@ on:
     - cron: '17 12 * * *'
     - cron: '17 14 * * *'
   workflow_dispatch:
+    inputs:
+      monthly:
+        description: Also make this month's celebrants reel now
+        type: boolean
+        default: false
 permissions:
   contents: write
   id-token: write
@@ -27,6 +32,8 @@ jobs:
           mkdir -p ~/.fonts && cp tools/fonts/*.ttf ~/.fonts/ && fc-cache -f
           pip install -q --break-system-packages cairocffi numpy scipy
       - name: Make the reels
+        env:
+          MONTHLY: ${{ inputs.monthly }}
         run: python3 tools/make_greetings.py
       - name: Queue them
         run: |

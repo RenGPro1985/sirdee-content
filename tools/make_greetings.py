@@ -42,10 +42,12 @@ def photo(p,tmp,i):
 def main():
     a=sys.argv; now=dt.datetime.now(dt.timezone(dt.timedelta(hours=8))); day=(now+dt.timedelta(days=1)).date().isoformat()
     out=a[a.index('--out')+1] if '--out' in a else os.path.join(ROOT,'greetings'); os.makedirs(out,exist_ok=True); tj=os.path.join(out,'today.json')
-    if '--feed' in a: feed=json.load(open(a[a.index('--feed')+1])); day=feed['date']
-    else: feed=json.loads(get(PORTAL+day,{'Authorization':'Bearer '+token()}))
-    assert feed['date']==day
     old=json.load(open(tj)) if os.path.exists(tj) else {}
+    # a monthly reel asked for by hand stays in the queue when the backup run comes along
+    force=os.environ.get('MONTHLY')=='true' or (old.get('date')==day and old.get('month') is True)
+    if '--feed' in a: feed=json.load(open(a[a.index('--feed')+1])); day=feed['date']
+    else: feed=json.loads(get(PORTAL+day+('&monthly=1' if force else ''),{'Authorization':'Bearer '+token()}))
+    assert feed['date']==day
     sig=hashlib.sha256(json.dumps(feed,sort_keys=True).encode()).hexdigest()[:12]
     if old.get('date')==day and old.get('sig')==sig: print('Already queued for this date.'); return
     items=[]; tmp=tempfile.mkdtemp()
@@ -68,6 +70,6 @@ def main():
         items.append({'kind':'monthly','video':render('monthly',ps,{'month':mon},'m'),'caption':f'Attendance check! 📋 Lahat ng celebrants ng {mon}, present! 🎂🏆 Sino ang babatiin mo? Tag mo na sa comments. 🎉 '+TAGS['monthly']})
     for f in os.listdir(out):            # keep only what tonight's run needs; Facebook keeps its own copy
         if f.endswith('.mp4') and not f.startswith(day): os.remove(os.path.join(out,f))
-    json.dump({'date':day,'sig':sig,'items':items},open(tj,'w'),ensure_ascii=False,indent=1)
+    json.dump({'date':day,'sig':sig,'month':force,'items':items},open(tj,'w'),ensure_ascii=False,indent=1)
     print(f'Queued {len(items)} greeting reel(s).')
 if __name__=='__main__': main()
