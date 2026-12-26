@@ -41,6 +41,7 @@ def photo(p,tmp,i):
     return f if subprocess.run(['ffprobe','-v','error',f],capture_output=True).returncode==0 else None
 def main():
     a=sys.argv; now=dt.datetime.now(dt.timezone(dt.timedelta(hours=8))); day=(now+dt.timedelta(days=1)).date().isoformat()
+    if '--feed' not in a and now.hour<6: print('After midnight: tonight\'s queue is left alone.'); return   # a late GitHub start must not replace it
     out=a[a.index('--out')+1] if '--out' in a else os.path.join(ROOT,'greetings'); os.makedirs(out,exist_ok=True); tj=os.path.join(out,'today.json')
     old=json.load(open(tj)) if os.path.exists(tj) else {}
     # a monthly reel asked for by hand stays in the queue when the backup run comes along

@@ -1,10 +1,12 @@
 name: Greeting reels
 # Every evening (Manila): make tomorrow's birthday / work anniversary reels for the 12MN Make run.
-# 8:17 PM is the main run. 10:17 PM is a backup in case GitHub starts late; it does nothing if all is queued.
+# 8:17 PM is the main run. 10:17 PM and 11:07 PM ask the portal again, so anyone who left the team since then is taken
+# out of the queue (and late additions are put in). They do nothing when nothing changed.
 on:
   schedule:
     - cron: '17 12 * * *'
     - cron: '17 14 * * *'
+    - cron: '7 15 * * *'
   workflow_dispatch:
     inputs:
       monthly:
