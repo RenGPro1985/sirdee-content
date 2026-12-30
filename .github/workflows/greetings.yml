@@ -1,16 +1,19 @@
 name: Greeting reels
-# Every evening (Manila): make tomorrow's birthday / work anniversary reels for the 12MN Make run.
-# 8:17 PM is the main run. 10:17 PM and 11:07 PM ask the portal again, so anyone who left the team since then is taken
-# out of the queue (and late additions are put in). They do nothing when nothing changed.
+# Makes tomorrow's (Manila) birthday / work anniversary reels for the 12MN Make run.
+# GitHub can start scheduled jobs many hours late (seen Dec 2026: 8 hours), so this is asked for every hour instead of
+# relying on one evening run. Each run asks the portal again and does nothing when nothing changed; the last ones
+# before midnight take out anyone who left the team. Runs between 12 and 2 AM leave the night's queue alone.
 on:
   schedule:
-    - cron: '17 12 * * *'
-    - cron: '17 14 * * *'
-    - cron: '7 15 * * *'
+    - cron: '23 * * * *'
   workflow_dispatch:
     inputs:
       monthly:
         description: Also make this month's celebrants reel now
+        type: boolean
+        default: false
+      for_today:
+        description: Make today's reels instead of tomorrow's (for posting by hand after a missed run)
         type: boolean
         default: false
 permissions:
@@ -36,6 +39,7 @@ jobs:
       - name: Make the reels
         env:
           MONTHLY: ${{ inputs.monthly }}
+          FOR_TODAY: ${{ inputs.for_today }}
         run: python3 tools/make_greetings.py
       - name: Queue them
         run: |
